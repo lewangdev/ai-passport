@@ -33,6 +33,16 @@ Store reusable source images and generated display assets in `images/`.
 - Preserve editable sources where licensing permits, and record the source and license.
 - Never commit device QR secrets, credentials, or personal data in images.
 
+## Muse reference animation
+
+[`video/muse.mp4`](video/muse.mp4) is the user-supplied silent reference.
+[`images/muse/animation.muse`](images/muse/animation.muse) stores 100 indexed
+216 × 228 frames at 20 fps with an RGB565 palette, embedded read-only.
+`python3 tools/prepare_muse.py` regenerates it with ffmpeg and Pillow. The same
+folder holds `manifest.json` hashes and `contact.png` / `preview.png` previews.
+These are reference frames, not device screenshots. Redistribution rights are
+unverified; they are not MIT-licensed artwork. See [Muse](../docs/muse.md).
+
 ## Music and sound effects
 
 Store reusable music and sound-effect sources in `music/`.

@@ -1,0 +1,12 @@
+{
+  "source_sha256": "6c0f6e4a955915e94415cc980524284e1c6cb479b6c5571556e7d0ac06d35f94",
+  "asset_sha256": "3deb7e75e4acac18b2dab7ad5afabf55aad178a7e56fa1cfb0925dc6650d3a02",
+  "width": 216,
+  "height": 228,
+  "frames": 100,
+  "fps": 20,
+  "bytes": 4925324,
+  "format": "MUSE header + RGB565 palette + I8 frames",
+  "source_audio": false,
+  "license": "User supplied; redistribution rights unverified"
+}

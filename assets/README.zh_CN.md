@@ -31,6 +31,15 @@
 - 许可允许时保留可编辑源文件，并记录来源与许可。
 - 图片中不得包含设备二维码秘密、凭证或个人数据。
 
+## Muse 参考动画
+
+[`video/muse.mp4`](video/muse.mp4) 是用户提供的无声参考片段。
+[`images/muse/animation.muse`](images/muse/animation.muse) 为 100 帧 216 × 228、
+20 帧/秒、RGB565 调色板的只读索引动画。执行 `python3 tools/prepare_muse.py`
+可使用 ffmpeg 与 Pillow 重新生成。同目录包含 `manifest.json` 哈希及
+`contact.png` / `preview.png` 预览。这些是参考帧而非设备截图，再分发权未确认，
+不是 MIT 授权美术。见 [Muse 说明](../docs/muse.zh_CN.md)。
+
 ## 音乐与音效（music）
 
 可复用的音乐与音效源码放在 `music/`。

@@ -200,6 +200,8 @@ LICENSE                  Repository license
 
 ## Documentation index
 
+Application on this branch: [Muse companion](muse.md).
+
 Engineering and contribution guides define the rules; examples and archives
 provide reference material. Choose the entry that matches your task.
 
